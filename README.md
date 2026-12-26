@@ -65,3 +65,65 @@ Kern MCP connects Gemini, ChatGPT and Claude to your own computer, with your per
 ---
 
 ساخته شده توسط [Noperi](https://github.com/Noperi-00)
+
+---
+
+# Kern MCP (English)
+
+**Connect Gemini to your own computer.**
+
+> Beta version. So far it has only been tested with Gemini; ChatGPT and Claude connection guides are included in the app but not fully tested yet.
+
+Kern MCP is a small app that runs on your device and lets your AI assistant, with your permission, see files, run commands and do real work on that device. Everything stays on your device, and you decide what is allowed.
+
+## Download
+
+Get the build for your device from [Releases](../../releases/latest):
+
+| Device | File |
+|---|---|
+| Windows 64-bit | `Kern_Setup_win_x64.exe` |
+| Windows 32-bit | `Kern_Setup_win_x86.exe` |
+| macOS | `Kern_macOS_Universal.tar.gz` |
+| Linux and server | `Kern_Linux_Universal.tar.gz` |
+
+Windows has its own native app. macOS and Linux use the web version, and server mode is web-only, installed from the terminal.
+
+## Install
+
+**Windows:** run the installer and follow the steps. If you already have Kern, your settings and license stay in place.
+
+**macOS and Linux:**
+
+```bash
+tar -xzf Kern_*_Universal.tar.gz
+cd kern-mcp
+bash install.sh
+```
+
+**Server:**
+
+```bash
+bash install.sh --server
+kern-mcp --server
+```
+
+## Connect
+
+Open the app, start the server and tunnel, then copy the address and credentials from the Connection page. Step-by-step guides for Gemini, ChatGPT, Claude and Cursor are inside the app.
+
+## Buy and license
+
+Purchase happens in the Telegram bot, and payment is only inside the bot's private chat:
+
+**[@KernMcpBot](https://t.me/KernMcpBot)**
+
+A free 3-day trial is available. Support: [@Noperi_00](https://t.me/Noperi_00)
+
+## Security, in plain words
+
+- The server does not start without a valid license.
+- Every connection uses secure sign-in with your own admin password.
+- You decide what each tool may do: allowed, ask you first, or blocked.
+- Secrets are stored encrypted on your device and never shown in logs.
+- Updates come from this repository and are verified before installing.
