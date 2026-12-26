@@ -1,5 +1,7 @@
 # Kern MCP
 
+[🇮🇷 فارسی](#kern-mcp) · [🇬🇧 English](#kern-mcp-english)
+
 **Gemini را به کامپیوتر خودتان وصل کنید.**
 
 > نسخه آزمایشی است و فعلاً فقط با Gemini تست شده؛ اتصال ChatGPT و Claude در برنامه هست ولی هنوز تست نهایی نشده.
